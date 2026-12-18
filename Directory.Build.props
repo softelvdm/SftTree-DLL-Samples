@@ -1,0 +1,5 @@
+<Project>
+  <PropertyGroup>
+    <SftTreeDLLDir Condition="'$(SftTreeDLLDir)' == ''">$(MSBuildProgramFiles32)\Softelvdm\SftTree DLL 8.0</SftTreeDLLDir>
+  </PropertyGroup>
+</Project>

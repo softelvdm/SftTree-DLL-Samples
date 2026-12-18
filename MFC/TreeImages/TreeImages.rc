@@ -1,0 +1,134 @@
+//Microsoft Developer Studio generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#include "afxres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// English (U.S.) resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)
+#ifdef _WIN32
+LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_US
+#pragma code_page(1252)
+#endif //_WIN32
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "#include ""afxres.rc""  \t// Standard components\r\n"
+    "\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Bitmap
+//
+
+IDB_EXPANDABLE          BITMAP  DISCARDABLE     "RES\\ITEMEXP.BMP"
+IDB_EXPANDED            BITMAP  DISCARDABLE     "RES\\ITEMEXPD.BMP"
+IDB_LEAF                BITMAP  DISCARDABLE     "RES\\ITEMLEAF.BMP"
+IDB_LOGO                BITMAP  DISCARDABLE     "RES\\logo3.bmp"
+IDB_SMILE               BITMAP  DISCARDABLE     "RES\\Smile1.bmp"
+IDB_TOOLBAR             BITMAP  DISCARDABLE     "Res\\Toolbar.bmp"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Menu
+//
+
+IDR_MAINFRAME MENU DISCARDABLE 
+BEGIN
+    MENUITEM "E&xit!",                      ID_APP_EXIT
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Icon
+//
+
+// Icon with lowest ID value placed first to ensure application icon
+// remains consistent on all systems.
+IDI_ICON1               ICON    DISCARDABLE     "RES\\SftTree.ICO"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// PNG
+//
+
+IDR_WORLD               PNG     DISCARDABLE     "Res\\pic_world_48.png"
+IDR_BUTTONCOLLAPSED     PNG     DISCARDABLE     "Res\\buttoncollapsed2_16.png"
+IDR_BUTTONCOLLAPSED_HOT PNG     DISCARDABLE     "Res\\buttoncollapsed2_hot_16.png"
+IDR_BUTTONEXPANDED      PNG     DISCARDABLE     "Res\\buttonexpanded2_16.png"
+IDR_BUTTONEXPANDED_HOT  PNG     DISCARDABLE     "Res\\buttonexpanded2_hot_16.png"
+IDR_FOLDERCLOSED        PNG     DISCARDABLE     "Res\\FolderClosed2_16.png"
+IDR_FOLDEROPEN          PNG     DISCARDABLE     "Res\\FolderOpen2_16.png"
+IDR_FOLDERLEAF          PNG     DISCARDABLE     "Res\\Leaf2_16.png"
+IDR_WARN                PNG     DISCARDABLE     "Res\\pic_warn_32.png"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// String Table
+//
+
+STRINGTABLE PRELOAD DISCARDABLE 
+BEGIN
+    IDR_MAINFRAME           "Softel vdm, Inc. - Pictures Sample Application\nPictures\nPictures Document\n\n\nPictures.Document\nPictures Document"
+END
+
+STRINGTABLE PRELOAD DISCARDABLE 
+BEGIN
+    AFX_IDS_APP_TITLE       "Pictures Sample Application"
+    AFX_IDS_IDLEMESSAGE     "Ready"
+END
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    ID_APP_EXIT             "Quit the application"
+END
+
+#endif    // English (U.S.) resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+#include "afxres.rc"  	// Standard components
+
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+

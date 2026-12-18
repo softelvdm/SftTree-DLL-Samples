@@ -1,0 +1,96 @@
+//Microsoft Developer Studio generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#include <windows.h>
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// English (U.S.) resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)
+#ifdef _WIN32
+LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_US
+#pragma code_page(1252)
+#endif //_WIN32
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Menu
+//
+
+IDR_MAINMENU MENU DISCARDABLE 
+BEGIN
+    MENUITEM "E&xit!",                      IDM_EXIT
+END
+
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "#include <windows.h>\0"
+END
+
+3 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Bitmap
+//
+
+IDB_EXPANDABLE          BITMAP  DISCARDABLE     "RES\\ITEMEXP.BMP"
+IDB_EXPANDED            BITMAP  DISCARDABLE     "RES\\ITEMEXPD.BMP"
+IDB_LEAF                BITMAP  DISCARDABLE     "RES\\ITEMLEAF.BMP"
+IDB_SMILE               BITMAP  DISCARDABLE     "RES\\Smile1.bmp"
+IDB_LOGO                BITMAP  DISCARDABLE     "RES\\logo3.bmp"
+IDB_TOOLBAR             BITMAP  DISCARDABLE     "Res\\Toolbar.bmp"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Icon
+//
+
+// Icon with lowest ID value placed first to ensure application icon
+// remains consistent on all systems.
+IDI_ICON1               ICON    DISCARDABLE     "RES\\SftTree.ICO"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// PNG
+//
+
+IDR_BUTTONEXPANDED_HOT  PNG     DISCARDABLE     "Res\\buttonexpanded2_hot_16.png"
+IDR_BUTTONCOLLAPSED     PNG     DISCARDABLE     "Res\\buttoncollapsed2_16.png"
+IDR_BUTTONCOLLAPSED_HOT PNG     DISCARDABLE     "Res\\buttoncollapsed2_hot_16.png"
+IDR_BUTTONEXPANDED      PNG     DISCARDABLE     "Res\\buttonexpanded2_16.png"
+IDR_FOLDERLEAF          PNG     DISCARDABLE     "Res\\Leaf2_16.png"
+IDR_FOLDERCLOSED        PNG     DISCARDABLE     "Res\\FolderClosed2_16.png"
+IDR_FOLDEROPEN          PNG     DISCARDABLE     "Res\\FolderOpen2_16.png"
+IDR_WORLD               PNG     DISCARDABLE     "Res\\pic_world_48.png"
+IDR_WARN                PNG     DISCARDABLE     "Res\\pic_warn_32.png"
+#endif    // English (U.S.) resources
+/////////////////////////////////////////////////////////////////////////////
+
+
