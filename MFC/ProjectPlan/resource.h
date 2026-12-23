@@ -1,0 +1,17 @@
+#define IDR_MAINFRAME                   1
+#define IDD_MAIN                        101
+#define IDR_CONTEXT                     102
+#define IDC_TREE                        1001
+#define IDC_HELPTEXT                    1002
+#define IDC_EDIT                        1010
+#define ID_EDIT                         2001
+#define ID_NEWTASK                      2002
+#define ID_NEWSUBTASK                   2003
+#define ID_DUPLICATE                    2004
+#define ID_DELETE                       2005
+#define ID_MOVEUP                       2006
+#define ID_MOVEDOWN                     2007
+#define ID_INDENT                       2008
+#define ID_OUTDENT                      2009
+#define ID_EXPANDALL                    2010
+#define ID_COLLAPSEALL                  2011

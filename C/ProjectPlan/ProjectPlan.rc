@@ -1,0 +1,38 @@
+// SftTree/DLL 8.0 - ProjectPlan sample
+#include <windows.h>
+#include "SftTree.h"
+#include "resource.h"
+
+IDI_APP                 ICON                    "Res\\app.ico"
+
+IDD_MAIN DIALOGEX 0, 0, 590, 320
+STYLE DS_SETFONT | WS_POPUP | WS_CAPTION | WS_SYSMENU | WS_MINIMIZEBOX | WS_MAXIMIZEBOX | WS_THICKFRAME
+CAPTION "SftTree/DLL - Project Plan"
+FONT 8, "MS Shell Dlg", 0, 0, 0x1
+BEGIN
+    CONTROL         "",IDC_TREE,"SftTreeControl80",SFTTREESTYLE_NOTIFY | SFTTREESTYLE_SCROLL | SFTTREESTYLE_DRAGDROP | SFTTREESTYLE_MULTIPLESEL |
+                    SFTTREESTYLE_LEFTBUTTONONLY | SFTTREESTYLE_WANTKEYBOARDINPUT | WS_BORDER | WS_VSCROLL | WS_HSCROLL | WS_TABSTOP,7,7,576,268
+    LTEXT           "",IDC_HELPTEXT,7,282,508,34
+    PUSHBUTTON      "Close",IDCANCEL,523,299,60,14
+END
+
+IDR_CONTEXT MENU
+BEGIN
+    POPUP "Task"
+    BEGIN
+        MENUITEM "&Edit\tF2",                   ID_EDIT
+        MENUITEM SEPARATOR
+        MENUITEM "&New Task\tIns",              ID_NEWTASK
+        MENUITEM "New &Subtask\tShift+Ins",     ID_NEWSUBTASK
+        MENUITEM "D&uplicate",                  ID_DUPLICATE
+        MENUITEM "&Delete\tDel",                ID_DELETE
+        MENUITEM SEPARATOR
+        MENUITEM "Move U&p",                    ID_MOVEUP
+        MENUITEM "Move Do&wn",                  ID_MOVEDOWN
+        MENUITEM "&Indent",                     ID_INDENT
+        MENUITEM "&Outdent",                    ID_OUTDENT
+        MENUITEM SEPARATOR
+        MENUITEM "E&xpand All",                 ID_EXPANDALL
+        MENUITEM "&Collapse All",               ID_COLLAPSEALL
+    END
+END

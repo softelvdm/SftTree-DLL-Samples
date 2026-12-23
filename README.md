@@ -2,7 +2,7 @@
 
 C and C++/MFC sample projects for **SftTree/DLL 8.0**, a Win32 tree control with multiple columns (a tree grid) for applications written in C, C++ and MFC.
 
-![SftTree/DLL with its parts labeled: row and column headers, expand/collapse buttons, tree lines, label, item and cell images, sort indicator, filter button, a splitter bar, column footers and merged cells](images/sfttree-dll.png)
+![Three SftTree/DLL samples: DemoSample, a task list with check boxes and progress bars; ProjectPlan, with an owner-drawn timeline; and Dashboard in dark mode, with charts, sliders and combo boxes in its cells](images/sfttree-dll.png)
 
 **[Product page and free trial](https://softelvdm.com/Store/Product-Detail/Name/SftTree%20DLL%208%200?ProductId=3125)** · **[Documentation](https://softelvdm.com/Documentation/SftTree%20DLL%208%200)**
 
@@ -21,16 +21,14 @@ C and C++/MFC sample projects for **SftTree/DLL 8.0**, a Win32 tree control with
 
 | Sample | C | MFC | Shows |
 | --- | --- | --- | --- |
-| CellEditing | [C/CellEditing](C/CellEditing) | [MFC/CellEditing](MFC/CellEditing) | Cell editing with an edit control and a combo box, with cell navigation and restricted cells |
-| ContentWindows | — | [MFC/ContentWindows](MFC/ContentWindows) | Cells containing other windows: Windows Media Player, Internet Explorer and a dialog |
-| ContextMenu | [C/ContextMenu](C/ContextMenu) | [MFC/ContextMenu](MFC/ContextMenu) | Context menus, sort indicators and dropdown/filter buttons |
-| DragDrop | [C/DragDrop](C/DragDrop) | [MFC/DragDrop](MFC/DragDrop) | Drag and drop within and between tree controls |
-| OLEDrag | — | [MFC/OLEDrag](MFC/OLEDrag) | OLE drag and drop within a tree control and with Windows Explorer |
-| OwnerDraw | [C/OwnerDraw](C/OwnerDraw) | [MFC/OwnerDraw](MFC/OwnerDraw) | Owner-drawn cells and column headers |
-| Speed | — | [MFC/Speed](MFC/Speed) | The performance when adding and deleting many items |
-| TreeImages | [C/TreeImages](C/TreeImages) | [MFC/TreeImages](MFC/TreeImages) | Image types, progress bars, check boxes and radio buttons |
-| TreeView | — | [MFC/TreeView](MFC/TreeView) | `CSftTree` and `CSftTreeSplit` in a view, used like MFC's `CTreeView` |
-| Virtual | [C/Virtual](C/Virtual) | [MFC/Virtual](MFC/Virtual) | Virtual mode, showing a list of one million items |
+| DemoSample | [C/DemoSample](C/DemoSample) | [MFC/DemoSample](MFC/DemoSample) | A task list with columns, check boxes, pictures, progress bars, a column footer and sorting, with options for the look of the tree control |
+| EventViewer | [C/EventViewer](C/EventViewer) | [MFC/EventViewer](MFC/EventViewer) | The notifications of a tree control and their data, with drag and drop, cell editing and an item that refuses to expand |
+| ProjectPlan | [C/ProjectPlan](C/ProjectPlan) | [MFC/ProjectPlan](MFC/ProjectPlan) | An owner-drawn timeline, cell editing with an edit control and a combo box, drag and drop of several items and a context menu |
+| LogViewer | [C/LogViewer](C/LogViewer) | [MFC/LogViewer](MFC/LogViewer) | One million records in virtual mode, in a split tree control with filters in the column headers, a search and scroll tips |
+| Explorer | — | [MFC/Explorer](MFC/Explorer) | Folders and files in a view based on `CSftTree`, similar to MFC's `CTreeView`, with OLE drag and drop and the clipboard to and from other programs |
+| Dashboard | — | [MFC/Dashboard](MFC/Dashboard) | Content windows: charts, sliders, combo boxes and a dialog in the cells of a tree control |
+
+All samples follow the Windows dark mode and high contrast settings and the scaling of the monitor they are on, and all of them can be used with the keyboard alone.
 
 The documentation's [Samples](https://softelvdm.com/Documentation/SftTree%20DLL%208%200/Topic/g_samples) topic has a page for each sample.
 

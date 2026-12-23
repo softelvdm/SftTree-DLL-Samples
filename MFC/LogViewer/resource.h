@@ -1,0 +1,13 @@
+#define IDR_MAINFRAME                   1
+#define IDD_MAIN                        101
+#define IDC_TREE                        1001
+#define IDC_FIND                        1002
+#define IDC_FINDNEXT                    1003
+#define IDC_FOLLOW                      1004
+#define IDC_STATUS                      1005
+#define IDC_DETAILS                     1006
+#define ID_ONLYLEVEL                    2001
+#define ID_ONLYSOURCE                   2002
+#define ID_SHOWALL                      2003
+#define ID_LEVELS                       2100
+#define ID_SOURCES                      2200

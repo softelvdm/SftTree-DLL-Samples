@@ -1,0 +1,117 @@
+// Microsoft Visual C++ generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#include "afxres.h"
+#include "SftTree.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// English (United States) resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)
+LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_US
+#pragma code_page(1252)
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE
+BEGIN
+    "#include ""afxres.h""\r\n"
+    "#include ""SftTree.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE
+BEGIN
+    "#include ""afxres.rc""  \t// Standard components\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Icon
+//
+
+IDR_MAINFRAME           ICON                    "Res\\app.ico"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_MAIN DIALOGEX 0, 0, 520, 320
+STYLE DS_SETFONT | WS_POPUP | WS_CAPTION | WS_SYSMENU | WS_MINIMIZEBOX | WS_MAXIMIZEBOX | WS_THICKFRAME
+CAPTION "SftTree/DLL - Dashboard"
+FONT 8, "MS Shell Dlg", 0, 0, 0x1
+BEGIN
+    CONTROL         "",IDC_TREE,"SftTreeControl80",SFTTREESTYLE_NOTIFY | SFTTREESTYLE_LEFTBUTTONONLY | SFTTREESTYLE_SCROLL |
+                    SFTTREESTYLE_VARIABLE | WS_BORDER | WS_VSCROLL | WS_HSCROLL | WS_TABSTOP,7,7,506,282
+    LTEXT           "Expand a room to see its other settings. With the keyboard, choose a room with the arrow keys, then press Tab to get to its controls and Esc to return.",
+                    IDC_HELPTEXT,7,297,440,18
+    PUSHBUTTON      "Close",IDCANCEL,463,299,50,14,WS_GROUP
+END
+
+IDD_TARGET DIALOGEX 0, 0, 108, 14
+STYLE DS_SETFONT | DS_CONTROL | WS_CHILD
+FONT 8, "MS Shell Dlg", 0, 0, 0x1
+BEGIN
+    CONTROL         "",IDC_SLIDER,"msctls_trackbar32",TBS_HORZ | TBS_NOTICKS | WS_TABSTOP,0,0,80,14
+    LTEXT           "",IDC_VALUE,82,3,26,8
+END
+
+IDD_SETTINGS DIALOGEX 0, 0, 374, 74
+STYLE DS_SETFONT | DS_CONTROL | WS_CHILD
+FONT 8, "MS Shell Dlg", 0, 0, 0x1
+BEGIN
+    CONTROL         "Temperature",IDC_CHART,"Static",SS_LEFT,2,2,194,70
+    CONTROL         "Lower the temperature at night",IDC_NIGHT,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,208,5,150,10
+    LTEXT           "From:",IDC_STATIC,218,22,22,8
+    COMBOBOX        IDC_FROM,242,20,52,120,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "to:",IDC_STATIC,300,22,12,8
+    COMBOBOX        IDC_TO,314,20,52,120,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Notes:",IDC_STATIC,208,41,30,8
+    EDITTEXT        IDC_NOTES,242,39,124,12,ES_AUTOHSCROLL
+    PUSHBUTTON      "Boost",IDC_BOOST,302,56,64,14
+END
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// String Table
+//
+
+STRINGTABLE
+BEGIN
+    AFX_IDS_APP_TITLE       "SftTree/DLL - Dashboard"
+END
+
+#endif    // English (United States) resources
+/////////////////////////////////////////////////////////////////////////////
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+#include "afxres.rc"  	// Standard components
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
